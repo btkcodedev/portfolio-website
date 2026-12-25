@@ -36,7 +36,7 @@ jobs:
           npm ci
           printf 'entry_point=%s\n' "$deploy_dir" >> "$GITHUB_OUTPUT"
           node -p '"version=" + require("./package.json").dependencies["firebase-tools"]' >> "$GITHUB_OUTPUT"
-      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0.11.0
+      - uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0.12.0
         env:
           npm_config_offline: 'true'
         with:
